@@ -1,0 +1,1 @@
+node -e "process.stdout.write(crupto.randomBytes(1e9))" > big.file
